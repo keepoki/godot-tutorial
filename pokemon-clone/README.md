@@ -1,5 +1,5 @@
-Pokemon Clone in Godot
+# Pokemon Clone in Godot
 
-https://www.youtube.com/watch?v=QylyjVsmW3E&list=PLdSnLYEzOTtqegR6BJAooonhOvg4Am8d_
+<https://www.youtube.com/watch?v=QylyjVsmW3E&list=PLdSnLYEzOTtqegR6BJAooonhOvg4Am8d>_
 
-Pokemon Clone in Godot | Part 1 - Project Setup 완료
+1. [2026-07-04] Pokemon Clone in Godot | Part 1 - Project Setup 완료
